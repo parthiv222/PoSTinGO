@@ -1,0 +1,14 @@
+# Environment secrets
+.env
+.env.*
+
+# PHP temporary files
+*.log
+*.tmp
+
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# Editor settings
+.vscode/
